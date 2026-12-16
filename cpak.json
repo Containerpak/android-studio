@@ -4,7 +4,7 @@
   "name": "Android Studio",
   "description": "Build applications for Android devices.",
   "version": "2026.1.4.7",
-  "image": "ghcr.io/containerpak/android-studio@sha256:a936c436ed05c17aa0fe0f623067d7138a2641a36951de83fdb77858297b1398",
+  "image": "ghcr.io/containerpak/android-studio@sha256:a12f889d38cbafcfc8046b8abb5cd72eb3d23b71cb9858518a55211056df28f8",
   "runtime_sources": [
     {
       "name": "android-studio-quail4-linux.tar.gz",
